@@ -1,1 +1,0 @@
-[星舰模式](https://github.com/super95shao/shao-s-Flight-Control-with-cc-vs/wiki/%E6%98%9F%E8%88%B0%E6%A8%A1%E5%BC%8F)
