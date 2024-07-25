@@ -7,6 +7,9 @@ Welcome to the shao-s-Flight-Control-with-cc-vs wiki!
 
 ![20240725125403](https://github.com/user-attachments/assets/48d55b1c-f530-4a31-a99d-1dd74a34aaa5)
 
+该模式灵感来自于星际公民(Star Citizen)
+***
+
 > 飞控模式：
 1. 星舰 (SpaceShip)
 2. 穿越机 (QuadFPV)
